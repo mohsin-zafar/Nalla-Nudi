@@ -1,0 +1,1549 @@
+[
+  {
+    "englishWord": "Atom",
+    "kannadaMeaning": "ಪರಮಾಣು (Paramāṇu)",
+    "explanation": "The smallest unit of an element that retains its properties.",
+    "kannadaExplanation": "ವಸ್ತುವಿನ ಅತ್ಯಂತ ಚಿಕ್ಕ ಭಾಗ ಮತ್ತು ಅದರ ಗುಣಲಕ್ಷಣಗಳನ್ನು ಹೊಂದಿರುತ್ತದೆ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Molecule",
+    "kannadaMeaning": "ಅಣು (Aṇu)",
+    "explanation": "A group of atoms bonded together.",
+    "kannadaExplanation": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ಪರಮಾಣುಗಳ ಗುಂಪು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Cell",
+    "kannadaMeaning": "ಜೀವಕೋಶ (Jīvakōśa)",
+    "explanation": "The basic structural and functional unit of life.",
+    "kannadaExplanation": "ಜೀವಿಯ ರಚನೆ ಮತ್ತು ಕಾರ್ಯದ ಮೂಲ ಘಟಕ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Energy",
+    "kannadaMeaning": "ಶಕ್ತಿ (Śakti)",
+    "explanation": "The capacity to do work.",
+    "kannadaExplanation": "ಕೆಲಸ ಮಾಡುವ ಸಾಮರ್ಥ್ಯ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Force",
+    "kannadaMeaning": "ಬಲ (Bala)",
+    "explanation": "A push or pull acting on an object.",
+    "kannadaExplanation": "ವಸ್ತುವಿನ ಮೇಲೆ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ತಳ್ಳುವಿಕೆ ಅಥವಾ ಎಳೆಯುವಿಕೆ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Gravity",
+    "kannadaMeaning": "ಗುರುತ್ವಾಕರ್ಷಣೆ (Gurutvākarṣaṇe)",
+    "explanation": "Force that pulls objects toward the center of the earth.",
+    "kannadaExplanation": "ವಸ್ತುಗಳನ್ನು ಭೂಮಿಯ ಕೇಂದ್ರದತ್ತ ಎಳೆಯುವ ಬಲ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Photosynthesis",
+    "kannadaMeaning": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ (Dyutisanśhlēṣaṇe)",
+    "explanation": "Process by which plants make their own food using sunlight.",
+    "kannadaExplanation": "ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಬಳಸಿ ಸಸ್ಯಗಳು ಆಹಾರ ತಯಾರಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Respiration",
+    "kannadaMeaning": "ಉಸಿರಾಟ (Usirāṭa)",
+    "explanation": "The process of taking in oxygen and releasing carbon dioxide.",
+    "kannadaExplanation": "ಆಮ್ಲಜನಕವನ್ನು ತೆಗೆದುಕೊಂಡು ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್ ಅನ್ನು ಹೊರಬಿಡುವ ಪ್ರಕ್ರಿಯೆ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Acid",
+    "kannadaMeaning": "ಆಮ್ಲ (Āmla)",
+    "explanation": "A substance that tastes sour and turns blue litmus red.",
+    "kannadaExplanation": "ಹುಳಿ ರುಚಿ ಹೊಂದಿರುವ ಮತ್ತು ನೀಲಿ ಲಿಟ್ಮಸ್ ಅನ್ನು ಕೆಂಪಗೆ ಮಾಡುವ ವಸ್ತು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Base",
+    "kannadaMeaning": "ಪ್ರತ್ಯಾಮ್ಲ (Pratyāmla)",
+    "explanation": "A substance that tastes bitter and turns red litmus blue.",
+    "kannadaExplanation": "ಕಹಿ ರುಚಿ ಹೊಂದಿರುವ ಮತ್ತು ಕೆಂಪು ಲಿಟ್ಮಸ್ ಅನ್ನು ನೀಲಿ ಮಾಡುವ ವಸ್ತು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Fraction",
+    "kannadaMeaning": "ಭಿನ್ನರಾಶಿ (Bhinnarāśi)",
+    "explanation": "A numerical representation of a part of a whole.",
+    "kannadaExplanation": "ಒಂದು ಪೂರ್ಣ ವಸ್ತುವಿನ ಭಾಗವನ್ನು ಸೂಚಿಸುವ ಸಂಖ್ಯೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Equation",
+    "kannadaMeaning": "ಸಮೀಕರಣ (Samīkaraṇa)",
+    "explanation": "A mathematical statement that two expressions are equal.",
+    "kannadaExplanation": "ಎರಡು ಗಣಿತದ ಪದಗಳು ಸಮಾನವಾಗಿವೆ ಎಂದು ತೋರಿಸುವ ಹೇಳಿಕೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Voltage",
+    "kannadaMeaning": "ವೋಲ್ಟೇಜ್ (Vōltēj)",
+    "explanation": "The difference in electrical potential between two points.",
+    "kannadaExplanation": "ಎರಡು ಬಿಂದುಗಳ ನಡುವಿನ ವಿದ್ಯುತ್ ಸಾಮರ್ಥ್ಯದ ವ್ಯತ್ಯಾಸ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Current",
+    "kannadaMeaning": "ವಿದ್ಯುತ್ ಪ್ರವಾಹ (Vidyut Pravāha)",
+    "explanation": "The flow of electric charge.",
+    "kannadaExplanation": "ವಿದ್ಯುತ್ ಆವೇಶದ ಹರಿವು.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Evolution",
+    "kannadaMeaning": "ವಿಕಾಸ (Vikāsa)",
+    "explanation": "The process of gradual change in species over time.",
+    "kannadaExplanation": "ಕಾಲಾನಂತರದಲ್ಲಿ ಜೀವಿಗಳಲ್ಲಿ ಉಂಟಾಗುವ ಕ್ರಮೇಣ ಬದಲಾವಣೆ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Element",
+    "kannadaMeaning": "ಮೂಲಧಾತು (Mūladhātu)",
+    "explanation": "A pure substance consisting of only one type of atom.",
+    "kannadaExplanation": "ಒಂದೇ ವಿಧದ ಪರಮಾಣುಗಳನ್ನು ಹೊಂದಿರುವ ಶುದ್ಧ ವಸ್ತು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Compound",
+    "kannadaMeaning": "ಸಂಯುಕ್ತ (Sanyukta)",
+    "explanation": "A substance formed from two or more elements chemically united.",
+    "kannadaExplanation": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ಮೂಲಧಾತುಗಳು ರಾಸಾಯನಿಕವಾಗಿ ಸೇರಿ ಉಂಟಾಗುವ ವಸ್ತು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Radius",
+    "kannadaMeaning": "ತ್ರಿಜ್ಯ (Trijya)",
+    "explanation": "Distance from the center of a circle to its edge.",
+    "kannadaExplanation": "ವೃತ್ತದ ಕೇಂದ್ರದಿಂದ ಅದರ ಅಂಚಿನವರೆಗೆ ಇರುವ ದೂರ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Diameter",
+    "kannadaMeaning": "ವ್ಯಾಸ (Vyāsa)",
+    "explanation": "A straight line passing through the center of a circle.",
+    "kannadaExplanation": "ವೃತ್ತದ ಕೇಂದ್ರದ ಮೂಲಕ ಹಾದುಹೋಗುವ ಸರಳ ರೇಖೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Velocity",
+    "kannadaMeaning": "ವೇಗ (Vēga)",
+    "explanation": "The speed of an object in a specific direction.",
+    "kannadaExplanation": "ನಿರ್ದಿಷ್ಟ ದಿಕ್ಕಿನಲ್ಲಿ ವಸ್ತುವಿನ ಚಲನೆಯ ದರ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Acceleration",
+    "kannadaMeaning": "ವೇಗೋತ್ಕರ್ಷ (Vēgōtkarṣa)",
+    "explanation": "The rate of change of velocity.",
+    "kannadaExplanation": "ವೇಗ ಬದಲಾವಣೆಯ ದರ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "DNA",
+    "kannadaMeaning": "ಡಿಎನ್ಎ (DNA)",
+    "explanation": "The molecule that carries genetic information.",
+    "kannadaExplanation": "ಆನುವಂಶಿಕ ಮಾಹಿತಿಯನ್ನು ಹೊತ್ತೊಯ್ಯುವ ಅಣು.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Protein",
+    "kannadaMeaning": "ಪ್ರೋಟೀನ್ (Prōṭīn)",
+    "explanation": "Molecules essential for body growth and repair.",
+    "kannadaExplanation": "ದೇಹದ ಬೆಳವಣಿಗೆ ಮತ್ತು ದುಸ್ತಿಗೆ ಅಗತ್ಯವಿರುವ ಅಣುಗಳು.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Catalyst",
+    "kannadaMeaning": "ಉತ್ಪ್ರೇರಕ (Utprēraka)",
+    "explanation": "A substance that speeds up a chemical reaction.",
+    "kannadaExplanation": "ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯ ವೇಗವನ್ನು ಹೆಚ್ಚಿಸುವ ವಸ್ತು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Solvent",
+    "kannadaMeaning": "ದ್ರಾವಕ (Drāvaka)",
+    "explanation": "A substance that dissolves another substance.",
+    "kannadaExplanation": "ಮತ್ತೊಂದು ವಸ್ತುವನ್ನು ಕರಗಿಸಿಕೊಳ್ಳುವ ವಸ್ತು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Triangle",
+    "kannadaMeaning": "ತ್ರಿಕೋನ (Trikōna)",
+    "explanation": "A plane figure with three straight sides and three angles.",
+    "kannadaExplanation": "ಮೂರು ಬಾಹುಗಳು ಮತ್ತು ಮೂರು ಕೋನಗಳನ್ನು ಹೊಂದಿರುವ ಆಕೃತಿ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Polygon",
+    "kannadaMeaning": "ಬಹುಭುಜಾಕೃತಿ (Bahubhujākr̥ti)",
+    "explanation": "A plane figure with at least three straight sides.",
+    "kannadaExplanation": "ಕನಿಷ್ಠ ಮೂರು ಸರಳ ರೇಖೆಗಳನ್ನು ಹೊಂದಿರುವ ಆವೃತ ಆಕೃತಿ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Mass",
+    "kannadaMeaning": "ರಾಶಿ (Rāśi)",
+    "explanation": "The amount of matter in an object.",
+    "kannadaExplanation": "ವಸ್ತುವಿನಲ್ಲಿರುವ ದ್ರವ್ಯದ ಪ್ರಮಾಣ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Weight",
+    "kannadaMeaning": "ತೂಕ (Tūka)",
+    "explanation": "The force of gravity on an object.",
+    "kannadaExplanation": "ವಸ್ತುವಿನ ಮೇಲೆ ಗುರುತ್ವಾಕರ್ಷಣೆಯ ಬಲ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Organ",
+    "kannadaMeaning": "ಅಂಗ (Aṅga)",
+    "explanation": "A part of the body that performs a specific function.",
+    "kannadaExplanation": "ದೇಹದ ನಿರ್ದಿಷ್ಟ ಕೆಲಸ ಮಾಡುವ ಭಾಗ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Tissue",
+    "kannadaMeaning": "ಅಂಗಾಂಶ (Aṅgāṃśa)",
+    "explanation": "A group of cells that perform a similar function.",
+    "kannadaExplanation": "ಒಂದೇ ರೀತಿಯ ಕೆಲಸ ಮಾಡುವ ಜೀವಕೋಶಗಳ ಗುಂಪು.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Oxidation",
+    "kannadaMeaning": "ಉತ್ಕರ್ಷಣ (Utkarṣaṇa)",
+    "explanation": "A chemical reaction involving loss of electrons.",
+    "kannadaExplanation": "ಎಲೆಕ್ಟ್ರಾನ್ ಕಳೆದುಕೊಳ್ಳುವ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Reduction",
+    "kannadaMeaning": "ಅಪಕರ್ಷಣ (Apakarṣaṇa)",
+    "explanation": "A chemical reaction involving gain of electrons.",
+    "kannadaExplanation": "ಎಲೆಕ್ಟ್ರಾನ್ ಪಡೆದುಕೊಳ್ಳುವ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Perimeter",
+    "kannadaMeaning": "ಸುತ್ತಳತೆ (Suttaḷate)",
+    "explanation": "The total length around a shape.",
+    "kannadaExplanation": "ಒಂದು ಆಕೃತಿಯ ಸುತ್ತಲಿನ ಒಟ್ಟು ಉದ್ದ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Area",
+    "kannadaMeaning": "ವಿಸ್ತೀರ್ಣ (Vistīrṇa)",
+    "explanation": "The size of a surface.",
+    "kannadaExplanation": "ಮೇಲ್ಮೈಯ ಅಳತೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Refraction",
+    "kannadaMeaning": "ವಕ್ರೀಭವನ (Vakrībhavaṇa)",
+    "explanation": "Bending of light as it passes through different media.",
+    "kannadaExplanation": "ಬೆಳಕು ಒಂದು ಮಾಧ್ಯಮದಿಂದ ಇನ್ನೊಂದಕ್ಕೆ ಹೋದಾಗ ಬಾಗುವುದು.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Reflection",
+    "kannadaMeaning": "ಪ್ರತಿಫಲನ (Pratiphalaṇa)",
+    "explanation": "Bouncing back of light from a surface.",
+    "kannadaExplanation": "ಮೇಲ್ಮೈಯಿಂದ ಬೆಳಕು ಮರಳಿ ಬರುವುದು.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Digestion",
+    "kannadaMeaning": "ಜೀರ್ಣಕ್ರಿಯೆ (Jīrṇakriye)",
+    "explanation": "The process of breaking down food for energy.",
+    "kannadaExplanation": "ಆಹಾರವನ್ನು ಶಕ್ತಿಯನ್ನಾಗಿ ಪರಿವರ್ತಿಸಲು ವಿಭಜಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Hormone",
+    "kannadaMeaning": "ಹಾರ್ಮೋನ್ (Hārmōn)",
+    "explanation": "Chemical messengers in the body.",
+    "kannadaExplanation": "ದೇಹದ ರಾಸಾಯನಿಕ ಸಂಕೇತಕಾರಕಗಳು.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Isotope",
+    "kannadaMeaning": "ಸಮಸ್ಥಾನಿ (Samasthāni)",
+    "explanation": "Atoms of the same element with different neutron numbers.",
+    "kannadaExplanation": "ಒಂದೇ ಮೂಲಧಾತುವಿನ ವಿಭಿನ್ನ ನ್ಯೂಟ್ರಾನ್ ಸಂಖ್ಯೆ ಹೊಂದಿರುವ ಪರಮಾಣುಗಳು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Valency",
+    "kannadaMeaning": "ಸಂಯೋಜನಾ ಸಾಮರ್ಥ್ಯ (Saṃyōjanā Sāmarthya)",
+    "explanation": "The combining capacity of an atom.",
+    "kannadaExplanation": "ಪರಮಾಣುವಿನ ಸೇರ್ಪಡೆಯ ಸಾಮರ್ಥ್ಯ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Symmetry",
+    "kannadaMeaning": "ಸಮ್ಮಿತಿ (Sam'miti)",
+    "explanation": "Exact correspondence on opposite sides of a dividing line.",
+    "kannadaExplanation": "ಒಂದು ಗೆರೆಯ ಎರಡೂ ಬದಿಗಳಲ್ಲಿ ಒಂದೇ ರೀತಿಯ ಆಕಾರವಿರುವುದು.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Probability",
+    "kannadaMeaning": "ಸಂಭವನೀಯತೆ (Sambhavanīyate)",
+    "explanation": "The likelihood of an event occurring.",
+    "kannadaExplanation": "ಒಂದು ಘಟನೆ ಸಂಭವಿಸುವ ಸಾಧ್ಯತೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Density",
+    "kannadaMeaning": "ಸಾಂದ್ರತೆ (Sāndrate)",
+    "explanation": "Mass per unit volume of a substance.",
+    "kannadaExplanation": "ವಸ್ತುವಿನ ಏಕಮಾನ ಗಾತ್ರದಲ್ಲಿರುವ ರಾಶಿ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Pressure",
+    "kannadaMeaning": "ಒತ್ತಡ (Ottaḍa)",
+    "explanation": "Force applied per unit area.",
+    "kannadaExplanation": "ಏಕಮಾನ ವಿಸ್ತೀರ್ಣದ ಮೇಲೆ ಹಾಕುವ ಬಲ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Mitosis",
+    "kannadaMeaning": "ಮೈಟೋಸಿಸ್ (Maitōsīs)",
+    "explanation": "Cell division resulting in identical cells.",
+    "kannadaExplanation": "ಸಮಾನ ಜೀವಕೋಶಗಳನ್ನು ನೀಡುವ ಕೋಶ ವಿಭಜನೆ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Osmosis",
+    "kannadaMeaning": "ಅಭಿಸರಣೆ (Abisaraṇe)",
+    "explanation": "Movement of water through a semi-permeable membrane.",
+    "kannadaExplanation": "ಅರ್ಧವ್ಯಾಪ್ಯ ಪದರದ ಮೂಲಕ ನೀರಿನ ಚಲನೆ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Precipitate",
+    "kannadaMeaning": "ಅವಕ್ಷೇಪ (Avakṣēpa)",
+    "explanation": "An insoluble solid formed from a solution.",
+    "kannadaExplanation": "ದ್ರಾವಣದಿಂದ ಉಂಟಾಗುವ ಕರಗದ ಘನವಸ್ತು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Distillation",
+    "kannadaMeaning": "ಬಟ್ಟಿ ಇಳಿಸುವಿಕೆ (Baṭṭi Iḷisuvike)",
+    "explanation": "Separating liquid mixtures based on boiling points.",
+    "kannadaExplanation": "ಕುದಿಯುವ ಬಿಂದುಗಳ ಆಧಾರದ ಮೇಲೆ ದ್ರವ ಮಿಶ್ರಣಗಳನ್ನು ಬೇರ್ಪಡಿಸುವುದು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Ratio",
+    "kannadaMeaning": "ಅನುಪಾತ (Anupāta)",
+    "explanation": "A comparison of two quantities by division.",
+    "kannadaExplanation": "ಎರಡು ಅಳತೆಗಳ ನಡುವಿನ ಹೋಲಿಕೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Percentage",
+    "kannadaMeaning": "ಶೇಕಡಾವಾರು (Śēkaḍāvāru)",
+    "explanation": "A rate or amount in each hundred.",
+    "kannadaExplanation": "ನೂರರ ಮೇಲಿನ ಅಳತೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Inertia",
+    "kannadaMeaning": "ಜಡತ್ವ (Jaḍatva)",
+    "explanation": "Resistance to change in motion.",
+    "kannadaExplanation": "ಚಲನೆಯ ಬದಲಾವಣೆಯನ್ನು ವಿರೋಧಿಸುವ ಗುಣ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Magnetism",
+    "kannadaMeaning": "ಕಾಂತೀಯತೆ (Kāntīyate)",
+    "explanation": "Force of attraction or repulsion by magnets.",
+    "kannadaExplanation": "ಕಾಂತಗಳಿಂದ ಉಂಟಾಗುವ ಆಕರ್ಷಣೆ ಅಥವಾ ವಿಕರ್ಷಣೆ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Fertilization",
+    "kannadaMeaning": "ನಿಷೇಚನ (Niṣēcana)",
+    "explanation": "Fusion of male and female gametes.",
+    "kannadaExplanation": "ಗಂಡು ಮತ್ತು ಹೆಣ್ಣು ಜೀವಕೋಶಗಳ ಮಿಲನ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Enzyme",
+    "kannadaMeaning": "ಕಿಣ್ವ (Kiṇva)",
+    "explanation": "Biological catalyst that speeds up reactions.",
+    "kannadaExplanation": "ಜೈವಿಕ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ವೇಗಗೊಳಿಸುವ ಪ್ರೋಟೀನ್.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Electrolysis",
+    "kannadaMeaning": "ವಿದ್ಯುದ್ವಿಭಜನೆ (Vidyudvibhajane)",
+    "explanation": "Chemical decomposition using electricity.",
+    "kannadaExplanation": "ವಿದ್ಯುತ್ ಬಳಸಿ ರಾಸಾಯನಿಕ ವಿಭಜನೆ ಮಾಡುವುದು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Covalent",
+    "kannadaMeaning": "ಸಹವೇಲೆನ್ಸಿ (Sahavēlensi)",
+    "explanation": "A bond involving shared electrons.",
+    "kannadaExplanation": "ಎಲೆಕ್ಟ್ರಾನ್‌ಗಳ ಹಂಚಿಕೆಯಿಂದ ಉಂಟಾಗುವ ಬಂಧ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Theorem",
+    "kannadaMeaning": "ಪ್ರಮೇಯ (Prameya)",
+    "explanation": "A mathematical statement proven based on logic.",
+    "kannadaExplanation": "ತಾರ್ಕಿಕವಾಗಿ ಸಾಬೀತುಪಡಿಸಿದ ಗಣಿತದ ಹೇಳಿಕೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Integer",
+    "kannadaMeaning": "ಪೂರ್ಣಾಂಕ (Pūrṇāṅka)",
+    "explanation": "A whole number that can be positive, negative, or zero.",
+    "kannadaExplanation": "ಧನ, ಋಣ ಅಥವಾ ಶೂನ್ಯವಾಗಿರುವ ಪೂರ್ಣ ಸಂಖ್ಯೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Power",
+    "kannadaMeaning": "ಸಾಮರ್ಥ್ಯ (Sāmarthya)",
+    "explanation": "Rate of doing work.",
+    "kannadaExplanation": "ಕೆಲಸ ಮಾಡುವ ದರ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Work",
+    "kannadaMeaning": "ಕೆಲಸ (Kelasa)",
+    "explanation": "Energy transfer when force moves an object.",
+    "kannadaExplanation": "ಬಲವು ವಸ್ತುವನ್ನು ಚಲಿಸಿದಾಗ ವರ್ಗಾವಣೆಯಾಗುವ ಶಕ್ತಿ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Chlorophyll",
+    "kannadaMeaning": "ಪತ್ರಹರಿತ್ತು (Patraharittu)",
+    "explanation": "Green pigment in plants.",
+    "kannadaExplanation": "ಸಸ್ಯಗಳಲ್ಲಿರುವ ಹಸಿರು ಬಣ್ಣದ ದ್ರವ್ಯ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Antibiotic",
+    "kannadaMeaning": "ಪ್ರತಿಜೀವಕ (Pratijīvaka)",
+    "explanation": "Medicine that inhibits bacterial growth.",
+    "kannadaExplanation": "ಬ್ಯಾಕ್ಟೀರಿಯಾಗಳ ಬೆಳವಣಿಗೆಯನ್ನು ತಡೆಯುವ ಔಷಧ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Radioactivity",
+    "kannadaMeaning": "ವಿಕಿರಣಶೀಲತೆ (Vikiraṇaśīlate)",
+    "explanation": "Emission of particles or radiation from unstable nuclei.",
+    "kannadaExplanation": "ಅಸ್ಥಿರ ಪರಮಾಣು ಕೇಂದ್ರದಿಂದ ವಿಕಿರಣಗಳ ಹೊರಸೂಸುವಿಕೆ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Malleability",
+    "kannadaMeaning": "ಕುಟ್ಟ್ಯತೆ (Kuṭṭyate)",
+    "explanation": "Ability of metal to be beaten into sheets.",
+    "kannadaExplanation": "ಲೋಹವನ್ನು ಹೊಡೆದು ಹಾಳೆಗಳನ್ನಾಗಿ ಮಾಡುವ ಗುಣ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Exponent",
+    "kannadaMeaning": "ಘಾತಾಂಕ (Ghātāṅka)",
+    "explanation": "The power to which a number is raised.",
+    "kannadaExplanation": "ಒಂದು ಸಂಖ್ಯೆಯನ್ನು ಎಷ್ಟು ಬಾರಿ ಗುಣಿಸಬೇಕು ಎಂದು ತಿಳಿಸುವ ಸಂಖ್ಯೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Variable",
+    "kannadaMeaning": "ಚರಾಂಶ (Carāṃśa)",
+    "explanation": "A symbol for a value we don't know yet.",
+    "kannadaExplanation": "ಬದಲಾಗುವ ಬೆಲೆಯನ್ನು ಹೊಂದಿರುವ ಸಂಕೇತ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Heat",
+    "kannadaMeaning": "ಉಷ್ಣ (Uṣṇa)",
+    "explanation": "Energy transfer due to temperature difference.",
+    "kannadaExplanation": "ತಾಪಮಾನ ವ್ಯತ್ಯಾಸದಿಂದ ಉಂಟಾಗುವ ಶಕ್ತಿ ವರ್ಗಾವಣೆ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Temperature",
+    "kannadaMeaning": "ತಾಪಮಾನ (Tāpamāna)",
+    "explanation": "Measurement of hotness or coldness.",
+    "kannadaExplanation": "ವಸ್ತುವಿನ ಬಿಸಿ ಅಥವಾ ತಂಪಿನ ಅಳತೆ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Symbiosis",
+    "kannadaMeaning": "ಸಹಜೀವನ (Sahajīvana)",
+    "explanation": "Close interaction between different species.",
+    "kannadaExplanation": "ವಿಭಿನ್ನ ಜೀವಿಗಳ ನಡುವಿನ ನಿಕಟ ಸಂಬಂಧ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Pollination",
+    "kannadaMeaning": "ಪರಾಗಸ್ಪರ್ಶ (Parāgasparśa)",
+    "explanation": "Transfer of pollen grains to the stigma.",
+    "kannadaExplanation": "ಪರಾಗ ರೇಣುಗಳು ಶಲಾಕಾಗ್ರಕ್ಕೆ ವರ್ಗಾವಣೆಯಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Sublimation",
+    "kannadaMeaning": "ಉತ್ಪತನ (Utpatana)",
+    "explanation": "Direct change from solid to gas.",
+    "kannadaExplanation": "ಘನವಸ್ತು ನೇರವಾಗಿ ಅನಿಲವಾಗಿ ಬದಲಾಗುವುದು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Viscosity",
+    "kannadaMeaning": "ಸ್ನಿಗ್ಧತೆ (Snigdhatē)",
+    "explanation": "Resistance of a fluid to flow.",
+    "kannadaExplanation": "ದ್ರವಗಳ ಹರಿಯುವಿಕೆಗೆ ಇರುವ ಅಡೆತಡೆ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Tangent",
+    "kannadaMeaning": "ಸ್ಪರ್ಶಕ (Sparśaka)",
+    "explanation": "A line touching a curve at exactly one point.",
+    "kannadaExplanation": "ವಕ್ರರೇಖೆಯನ್ನು ಒಂದು ಬಿಂದುವಿನಲ್ಲಿ ಮಾತ್ರ ಮುಟ್ಟುವ ಸರಳ ರೇಖೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Sequence",
+    "kannadaMeaning": "ಶ್ರೇಣಿ (Śrēṇi)",
+    "explanation": "An ordered list of numbers.",
+    "kannadaExplanation": "ಸಂಖ್ಯೆಗಳ ಒಂದು ಕ್ರಮಬದ್ಧ ಪಟ್ಟಿ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Sound",
+    "kannadaMeaning": "ಶಬ್ದ (Śabda)",
+    "explanation": "Vibrations traveling through a medium.",
+    "kannadaExplanation": "ಮಾಧ್ಯಮದ ಮೂಲಕ ಸಾಗುವ ಕಂಪನಗಳು.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Wave",
+    "kannadaMeaning": "ಅಲೆ (Ale)",
+    "explanation": "Disturbance that transfers energy.",
+    "kannadaExplanation": "ಶಕ್ತಿಯನ್ನು ವರ್ಗಾಯಿಸುವ ಒಂದು ವಿಕೋಭೆ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Pathogen",
+    "kannadaMeaning": "ರೋಗಕಾರಕ (Rōgakāraka)",
+    "explanation": "A microorganism that causes disease.",
+    "kannadaExplanation": "ಕಾಯಿಲೆ ತರುವ ಸೂಕ್ಷ್ಮಜೀವಿ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Vaccine",
+    "kannadaMeaning": "ಲಸಿಕೆ (Lasike)",
+    "explanation": "Substance used to provide immunity against diseases.",
+    "kannadaExplanation": "ರೋಗಗಳ ವಿರುದ್ಧ ರೋಗನಿರೋಧಕ ಶಕ್ತಿ ನೀಡುವ ವಸ್ತು.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Corrosion",
+    "kannadaMeaning": "ಸಂಪರ್ಕತಡೆ (Sanyarkatade)",
+    "explanation": "Gradual destruction of metals by chemical reaction.",
+    "kannadaExplanation": "ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯಿಂದ ಲೋಹಗಳು ಕ್ರಮೇಣ ಹಾಳಾಗುವುದು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Allotrope",
+    "kannadaMeaning": "ಬಹುರೂಪಿ (Bahurūpi)",
+    "explanation": "Different structural forms of the same element.",
+    "kannadaExplanation": "ಒಂದೇ ಮೂಲಧಾತುವಿನ ವಿಭಿನ್ನ ರಚನಾತ್ಮಕ ರೂಪಗಳು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Mean",
+    "kannadaMeaning": "ಸರಾಸರಿ (Sarāsari)",
+    "explanation": "The average of a set of numbers.",
+    "kannadaExplanation": "ಸಂಖ್ಯೆಗಳ ಗುಂಪಿನ ಸರಾಸರಿ ಬೆಲೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Median",
+    "kannadaMeaning": "ಮಧ್ಯಾಂಕ (Madhyāṅka)",
+    "explanation": "The middle value in a sorted list.",
+    "kannadaExplanation": "ಕ್ರಮವಾಗಿ ಜೋಡಿಸಿದ ಸಂಖ್ಯೆಗಳ ನಡುವಿನ ಬೆಲೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Friction",
+    "kannadaMeaning": "ಘರ್ಷಣೆ (Gharṣaṇe)",
+    "explanation": "Force that opposes relative motion.",
+    "kannadaExplanation": "ಚಲನೆಯನ್ನು ವಿರೋಧಿಸುವ ಬಲ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Optics",
+    "kannadaMeaning": "ದೃಗ್ವಿಜ್ಞಾನ (Dr̥gvijñāna)",
+    "explanation": "The study of light and its properties.",
+    "kannadaExplanation": "ಬೆಳಕು ಮತ್ತು ಅದರ ಗುಣಗಳ ಅಧ್ಯಯನ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Ecosystem",
+    "kannadaMeaning": "ಜೀವಪರಿಸರ ವ್ಯವಸ್ಥೆ (Jīvaparissara Vyavasthe)",
+    "explanation": "Community of living and non-living things interacting.",
+    "kannadaExplanation": "ಜೀವಿಗಳು ಮತ್ತು ನಿರ್ಜೀವ ವಸ್ತುಗಳು ಪರಸ್ಪರ ಅವಲಂಬಿಸಿರುವ ವ್ಯವಸ್ಥೆ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Biodiversity",
+    "kannadaMeaning": "ಜೀವವೈವಿಧ್ಯ (Jīvavaividhya)",
+    "explanation": "Variety of life found on Earth.",
+    "kannadaExplanation": "ಭೂಮಿಯ ಮೇಲಿರುವ ಜೀವಿಗಳ ವೈವಿಧ್ಯತೆ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Diffusion",
+    "kannadaMeaning": "ವಿಸರಣೆ (Visaraṇe)",
+    "explanation": "Movement of particles from high to low concentration.",
+    "kannadaExplanation": "ಹೆಚ್ಚು ಸಾಂದ್ರತೆಯಿಂದ ಕಡಿಮೆ ಸಾಂದ್ರತೆಯತ್ತ ಕಣಗಳ ಚಲನೆ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Evaporation",
+    "kannadaMeaning": "ಬಾಷ್ಪೀಕರಣ (Bāṣpīkaraṇa)",
+    "explanation": "Process of liquid changing into gas.",
+    "kannadaExplanation": "ದ್ರವವು ಅನಿಲವಾಗಿ ಬದಲಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Prime Number",
+    "kannadaMeaning": "ಅವಿಭಾಜ್ಯ ಸಂಖ್ಯೆ (Avibhājya Saṅkhye)",
+    "explanation": "Number divisible only by 1 and itself.",
+    "kannadaExplanation": "ಒಂದು ಮತ್ತು ತನ್ನಿಂದ ಮಾತ್ರ ಭಾಗವಾಗುವ ಸಂಖ್ಯೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Composite Number",
+    "kannadaMeaning": "ಭಾಜ್ಯ ಸಂಖ್ಯೆ (Bhājya Saṅkhye)",
+    "explanation": "Number having more than two factors.",
+    "kannadaExplanation": "ಎರಡಕ್ಕಿಂತ ಹೆಚ್ಚು ಅಪವರ್ತನಗಳನ್ನು ಹೊಂದಿರುವ ಸಂಖ್ಯೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Momentum",
+    "kannadaMeaning": "ಸಂವೇಗ (Saṃvēga)",
+    "explanation": "Product of mass and velocity.",
+    "kannadaExplanation": "ರಾಶಿ ಮತ್ತು ವೇಗದ ಗುಣಲಬ್ಧ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Torque",
+    "kannadaMeaning": "ಭ್ರಮಣ ಬಲ (Bhramaṇa Bala)",
+    "explanation": "Twisting force that causes rotation.",
+    "kannadaExplanation": "ತಿರುಗುವಿಕೆಗೆ ಕಾರಣವಾಗುವ ಬಲ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Skeleton",
+    "kannadaMeaning": "ಅಸ್ಥಿಪಂಜರ (Asthipañjara)",
+    "explanation": "Internal framework of bones.",
+    "kannadaExplanation": "ಮೂಳೆಗಳ ಒಳರಚನೆ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Nerve",
+    "kannadaMeaning": "ನರ (Nara)",
+    "explanation": "Fibers that transmit impulses in the body.",
+    "kannadaExplanation": "ದೇಹದಲ್ಲಿ ಸಂಕೇತಗಳನ್ನು ಕಳುಹಿಸುವ ತಂತುಗಳು.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Saturation",
+    "kannadaMeaning": "ಸಂಪುಷ್ಟೀಕರಣ (Sampuṣṭīkaraṇa)",
+    "explanation": "Point when no more solute can dissolve.",
+    "kannadaExplanation": "ಹೆಚ್ಚಿನ ಪ್ರಮಾಣದ ದ್ರಾವ್ಯ ಕರಗಲು ಸಾಧ್ಯವಿಲ್ಲದ ಸ್ಥಿತಿ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Exothermic",
+    "kannadaMeaning": "ಉಷ್ಣಕ್ಷೇಪಕ (Uṣṇakṣēpaka)",
+    "explanation": "Reaction that releases heat.",
+    "kannadaExplanation": "ಉಷ್ಣವನ್ನು ಬಿಡುಗಡೆ ಮಾಡುವ ಕ್ರಿಯೆ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Coefficient",
+    "kannadaMeaning": "ಸಹಗುಣಕ (Sahaguṇaka)",
+    "explanation": "Numerical or constant factor in an algebraic term.",
+    "kannadaExplanation": "ಗಣಿತದ ಪದದಲ್ಲಿರುವ ಸಂಖ್ಯೆಯ ಭಾಗ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Function",
+    "kannadaMeaning": "ಉತ್ಪನ್ನ (Utpanna)",
+    "explanation": "Relationship where each input has one output.",
+    "kannadaExplanation": "ಒಂದು ಬೆಲೆಯನ್ನು ನೀಡಿದಾಗ ಒಂದು ನಿರ್ದಿಷ್ಟ ಉತ್ತರ ಬರುವ ಸಂಬಂಧ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Electricity",
+    "kannadaMeaning": "ವಿದ್ಯುತ್ (Vidyut)",
+    "explanation": "Form of energy resulting from flow of electrons.",
+    "kannadaExplanation": "ಎಲೆಕ್ಟ್ರಾನ್‌ಗಳ ಹರಿವಿನಿಂದ ಬರುವ ಶಕ್ತಿ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Resistance",
+    "kannadaMeaning": "ರೋಧ (Rōdha)",
+    "explanation": "Opposition to flow of current.",
+    "kannadaExplanation": "ವಿದ್ಯುತ್ ಹರಿವಿಗೆ ಇರುವ ಅಡೆತಡೆ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Metabolism",
+    "kannadaMeaning": "ಚಯಾಪಚಯ (Cayāpacaya)",
+    "explanation": "Chemical reactions that maintain life.",
+    "kannadaExplanation": "ಜೀವಕೋಶಗಳಲ್ಲಿ ನಡೆಯುವ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಗಳು.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Predator",
+    "kannadaMeaning": "ಪರಭಕ್ಷಕ (Parabhakṣaka)",
+    "explanation": "Animal that hunts others for food.",
+    "kannadaExplanation": "ಆಹಾರಕ್ಕಾಗಿ ಇತರ ಪ್ರಾಣಿಗಳನ್ನು ಬೇಟೆಯಾಡುವ ಪ್ರಾಣಿ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Neutralization",
+    "kannadaMeaning": "ತಟಸ್ಥೀಕರಣ (Taṭasthīkaraṇa)",
+    "explanation": "Reaction between acid and base to form salt and water.",
+    "kannadaExplanation": "ಆಮ್ಲ ಮತ್ತು ಪ್ರತ್ಯಾಮ್ಲಗಳ ನಡುವಿನ ಕ್ರಿಯೆ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Polymer",
+    "kannadaMeaning": "ಪಾಲಿಮರ್ (Pālimar)",
+    "explanation": "Large molecule made of repeating smaller units.",
+    "kannadaExplanation": "ಸಣ್ಣ ಘಟಕಗಳಿಂದ ಮಾಡಲ್ಪಟ್ಟ ದೊಡ್ಡ ಅಣು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Coordinate",
+    "kannadaMeaning": "ನಿರ್ದೇಶಾಂಕ (Nirdēśāṅka)",
+    "explanation": "Numbers used to indicate position on a plane.",
+    "kannadaExplanation": "ಸ್ಥಾನವನ್ನು ತೋರಿಸಲು ಬಳಸುವ ಸಂಖ್ಯೆಗಳು.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Slope",
+    "kannadaMeaning": "ಇಳಿಜಾರು (Iḷijāru)",
+    "explanation": "Measure of steepness of a line.",
+    "kannadaExplanation": "ಒಂದು ರೇಖೆಯ ಓರೆ ಅಥವಾ ವಾಲಿಕೆಯ ಅಳತೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Atomicity",
+    "kannadaMeaning": "ಪರಮಾಣುತ್ವ (Paramāṇutva)",
+    "explanation": "Number of atoms in a molecule.",
+    "kannadaExplanation": "ಅಣುವಿನಲ್ಲಿರುವ ಪರಮಾಣುಗಳ ಸಂಖ್ಯೆ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Anatomy",
+    "kannadaMeaning": "ಶರೀರಶಾಸ್ತ್ರ (Śarīraśāstra)",
+    "explanation": "Study of structure of organisms.",
+    "kannadaExplanation": "ಜೀವಿಗಳ ರಚನೆಯ ಅಧ್ಯಯನ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Frequency",
+    "kannadaMeaning": "ಆವರ್ತನ (Āvartana)",
+    "explanation": "Number of occurrences per unit time.",
+    "kannadaExplanation": "ಒಂದು ಸೆಕೆಂಡಿನಲ್ಲಿ ಆಗುವ ಕಂಪನಗಳ ಸಂಖ್ಯೆ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Amplitude",
+    "kannadaMeaning": "ವೈಶಾಲ್ಯ (Vaiśālya)",
+    "explanation": "Maximum displacement from equilibrium.",
+    "kannadaExplanation": "ಅಲೆಯ ಗರಿಷ್ಠ ಎತ್ತರ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Volume",
+    "kannadaMeaning": "ಗಾತ್ರ (Gātra)",
+    "explanation": "Space occupied by an object.",
+    "kannadaExplanation": "ವಸ್ತು ಆಕ್ರಮಿಸುವ ಸ್ಥಳ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Pythagoras Theorem",
+    "kannadaMeaning": "ಪೈಥಾಗೋರಸ್ ಪ್ರಮೇಯ (Paithāgōras Prameya)",
+    "explanation": "Relation between sides of a right-angled triangle.",
+    "kannadaExplanation": "ಲಂಬಕೋನ ತ್ರಿಕೋನಗಳ ಬಾಹುಗಳ ನಡುವಿನ ಸಂಬಂಧ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Catalysis",
+    "kannadaMeaning": "ಉತ್ಪ್ರೇರಣೆ (Utprēraṇe)",
+    "explanation": "Acceleration of a reaction by a catalyst.",
+    "kannadaExplanation": "ಉತ್ಪ್ರೇರಕದಿಂದ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆಯ ವೇಗ ಹೆಚ್ಚುವುದು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Fusion",
+    "kannadaMeaning": "ಸಮ್ಮಿಲನ (Sam'milana)",
+    "explanation": "Process of joining two or more things into one.",
+    "kannadaExplanation": "ಎರಡು ವಸ್ತುಗಳು ಒಂದಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Fission",
+    "kannadaMeaning": "ವಿಭಜನೆ (Vibhajane)",
+    "explanation": "Process of splitting something into parts.",
+    "kannadaExplanation": "ವಸ್ತುವು ತುಂಡುಗಳಾಗಿ ವಿಭಜನೆಯಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Clone",
+    "kannadaMeaning": "ತದ್ರೂಪಿ (Tadrūpi)",
+    "explanation": "Genetically identical copy of an organism.",
+    "kannadaExplanation": "ಒಂದು ಜೀವಿಯ ತದ್ರೂಪಿ ನಕಲು.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Fermentation",
+    "kannadaMeaning": "ಹುದುಗುವಿಕೆ (Huduguvike)",
+    "explanation": "Breakdown of substances by microbes like yeast.",
+    "kannadaExplanation": "ಸೂಕ್ಷ್ಮಜೀವಿಗಳಿಂದ ವಸ್ತುಗಳ ವಿಭಜನೆ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Isomer",
+    "kannadaMeaning": "ಸಮಘಟಕ (Samaghaṭaka)",
+    "explanation": "Compounds with same formula but different structures.",
+    "kannadaExplanation": "ಒಂದೇ ಸೂತ್ರ ಮತ್ತು ವಿಭಿನ್ನ ರಚನೆ ಹೊಂದಿರುವ ಸಂಯುಕ್ತಗಳು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Hydrocarbon",
+    "kannadaMeaning": "ಹೈಡ್ರೋಕಾರ್ಬನ್ (Haiḍrōkārban)",
+    "explanation": "Compounds made of only carbon and hydrogen.",
+    "kannadaExplanation": "ಕಾರ್ಬನ್ ಮತ್ತು ಹೈಡ್ರೋಜನ್ ಮಾತ್ರ ಇರುವ ಸಂಯುಕ್ತಗಳು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Tangent",
+    "kannadaMeaning": "ಸ್ಪರ್ಶಕ (Sparśaka)",
+    "explanation": "A line touching a circle at one point.",
+    "kannadaExplanation": "ವೃತ್ತವನ್ನು ಒಂದೇ ಬಿಂದುವಿನಲ್ಲಿ ಮುಟ್ಟುವ ರೇಖೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Probability",
+    "kannadaMeaning": "ಸಂಭವನೀಯತೆ (Sambhavanīyate)",
+    "explanation": "Likelihood of something happening.",
+    "kannadaExplanation": "ಒಂದು ಘಟನೆ ನಡೆಯುವ ಸಾಧ್ಯತೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Refractive Index",
+    "kannadaMeaning": "ವಕ್ರೀಭವನ ಸೂಚ್ಯಂಕ (Vakrībhavaṇa Sūcyāṅka)",
+    "explanation": "Ratio of speed of light in vacuum to a medium.",
+    "kannadaExplanation": "ಬೆಳಕಿನ ವೇಗದ ಹೋಲಿಕೆಯ ಸೂಚ್ಯಂಕ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Concave",
+    "kannadaMeaning": "ನಿಮ್ನ (Nimna)",
+    "explanation": "Curved inwards like a cave.",
+    "kannadaExplanation": "ಒಳಭಾಗದಲ್ಲಿ ತಗ್ಗಾಗಿರುವ ಮೇಲ್ಮೈ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Convex",
+    "kannadaMeaning": "ಪೀನ (Pīna)",
+    "explanation": "Curved outwards.",
+    "kannadaExplanation": "ಹೊರಭಾಗದಲ್ಲಿ ಉಬ್ಬಿರುವ ಮೇಲ್ಮೈ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Gene",
+    "kannadaMeaning": "ತಳಿ (Taḷi)",
+    "explanation": "Basic unit of heredity.",
+    "kannadaExplanation": "ಆನುವಂಶಿಕತೆಯ ಮೂಲ ಘಟಕ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Chromatography",
+    "kannadaMeaning": "ವರ್ಣರೇಖನ ಶಾಸ್ತ್ರ (Varṇarēkhana Śāstra)",
+    "explanation": "Technique for separating mixtures of colors or chemicals.",
+    "kannadaExplanation": "ಬಣ್ಣ ಅಥವಾ ರಾಸಾಯನಿಕಗಳನ್ನು ಬೇರ್ಪಡಿಸುವ ವಿಧಾನ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Solubility",
+    "kannadaMeaning": "ಕರಗುವಿಕೆ (Karaguvike)",
+    "explanation": "Ability of a substance to dissolve.",
+    "kannadaExplanation": "ವಸ್ತುವು ದ್ರವದಲ್ಲಿ ಕರಗುವ ಸಾಮರ್ಥ್ಯ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Angle",
+    "kannadaMeaning": "ಕೋನ (Kōna)",
+    "explanation": "Space between two intersecting lines.",
+    "kannadaExplanation": "ಎರಡು ರೇಖೆಗಳು ಸಂಧಿಸುವ ಜಾಗ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Vertex",
+    "kannadaMeaning": "ಶೃಂಗ (Śr̥ṅga)",
+    "explanation": "Point where two lines meet.",
+    "kannadaExplanation": "ಎರಡು ಗೆರೆಗಳು ಸಂಧಿಸುವ ತುದಿ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Lattice",
+    "kannadaMeaning": "ಲ್ಯಾಟಿಸ್ (Lyāṭis)",
+    "explanation": "Regular repeated 3D arrangement of atoms.",
+    "kannadaExplanation": "ಪರಮಾಣುಗಳ ಕ್ರಮಬದ್ಧ ಜೋಡಣೆ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Molar Mass",
+    "kannadaMeaning": "ಮೋಲಾರ್ ರಾಶಿ (Mōlār Rāśi)",
+    "explanation": "Mass of one mole of a substance.",
+    "kannadaExplanation": "ಒಂದು ಮೋಲ್ ವಸ್ತುವಿನ ತೂಕ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Niche",
+    "kannadaMeaning": "ಸ್ಥಾನ (Sthāna)",
+    "explanation": "Role of an organism in its environment.",
+    "kannadaExplanation": "ಪರಿಸರದಲ್ಲಿ ಜೀವಿಯ ಕೆಲಸ ಅಥವಾ ಸ್ಥಾನ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Biome",
+    "kannadaMeaning": "ಜೈವಿಕ ವಲಯ (Jaivika Valaya)",
+    "explanation": "Large community of plants and animals in a region.",
+    "kannadaExplanation": "ನಿರ್ದಿಷ್ಟ ಹವಾಮಾನವಿರುವ ಜೀವಿಗಳ ವಾಸಸ್ಥಾನ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Capacitor",
+    "kannadaMeaning": "ಸಂಗ್ರಹಕ (Saṅgrahaka)",
+    "explanation": "Device used to store electric charge.",
+    "kannadaExplanation": "ವಿದ್ಯುತ್ ಆವೇಶವನ್ನು ಸಂಗ್ರಹಿಸುವ ಸಾಧನ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Inductor",
+    "kannadaMeaning": "ಪ್ರೇರಕ (Prēraka)",
+    "explanation": "Component that stores energy in magnetic field.",
+    "kannadaExplanation": "ಕಾಂತೀಯ ಕ್ಷೇತ್ರದಲ್ಲಿ ಶಕ್ತಿಯನ್ನು ಸಂಗ್ರಹಿಸುವ ಸಾಧನ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Factorial",
+    "kannadaMeaning": "ಫ್ಯಾಕ್ಟೋರಿಯಲ್ (Phyāktōriyal)",
+    "explanation": "Product of all positive integers up to n.",
+    "kannadaExplanation": "ಸಂಖ್ಯೆಯವರೆಗಿನ ಎಲ್ಲಾ ಪೂರ್ಣಾಂಕಗಳ ಗುಣಲಬ್ಧ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Logarithm",
+    "kannadaMeaning": "ಲಘುಗಣಕ (Laghugaṇaka)",
+    "explanation": "The power to which a base must be raised to produce a number.",
+    "kannadaExplanation": "ಒಂದು ಸಂಖ್ಯೆಯನ್ನು ಪಡೆಯಲು ಬೇಕಾದ ಘಾತ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Semiconductor",
+    "kannadaMeaning": "ಅರ್ಧವಾಹಕ (Ardhavāhaka)",
+    "explanation": "Material with conductivity between conductor and insulator.",
+    "kannadaExplanation": "ವಿದ್ಯುತ್ ಅನ್ನು ಅರೆಬರೆಯಾಗಿ ಹರಿಸುವ ವಸ್ತು.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Transistor",
+    "kannadaMeaning": "ಟ್ರಾನ್ಸಿಸ್ಟರ್ (Trānsisṭar)",
+    "explanation": "Semiconductor device used to switch or amplify signals.",
+    "kannadaExplanation": "ವಿದ್ಯುತ್ ಸಂಕೇತಗಳನ್ನು ನಿಯಂತ್ರಿಸುವ ಸಾಧನ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Species",
+    "kannadaMeaning": "ತಳಿ/ಜಾತಿ (Taḷi/Jāti)",
+    "explanation": "Group of organisms capable of breeding.",
+    "kannadaExplanation": "ಸಂತಾನೋತ್ಪತ್ತಿ ಮಾಡಬಲ್ಲ ಜೀವಿಗಳ ಗುಂಪು.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Habitat",
+    "kannadaMeaning": "ವಾಸಸ್ಥಾನ (Vāsasthāna)",
+    "explanation": "Natural home of an organism.",
+    "kannadaExplanation": "ಜೀವಿಗಳು ವಾಸಿಸುವ ನೈಸರ್ಗಿಕ ಸ್ಥಳ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Titration",
+    "kannadaMeaning": "ಟೈಟ್ರೇಶನ್ (Ṭaiṭrēśan)",
+    "explanation": "Method to determine concentration of a solution.",
+    "kannadaExplanation": "ದ್ರಾವಣದ ಸಾಂದ್ರತೆಯನ್ನು ಕಂಡುಹಿಡಿಯುವ ವಿಧಾನ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Titrant",
+    "kannadaMeaning": "ಟೈಟ್ರಾಂಟ್ (Ṭaiṭrāṇṭ)",
+    "explanation": "Solution of known concentration used in titration.",
+    "kannadaExplanation": "ಗೊತ್ತಿರುವ ಸಾಂದ್ರತೆಯ ದ್ರಾವಣ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Vector",
+    "kannadaMeaning": "ಸದೀಶ (Sadīśa)",
+    "explanation": "Quantity having both magnitude and direction.",
+    "kannadaExplanation": "ಗಾತ್ರ ಮತ್ತು ದಿಕ್ಕು ಎರಡನ್ನೂ ಹೊಂದಿರುವ ಅಳತೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Scalar",
+    "kannadaMeaning": "ಅದೀಶ (Adīśa)",
+    "explanation": "Quantity having only magnitude.",
+    "kannadaExplanation": "ಗಾತ್ರವನ್ನು ಮಾತ್ರ ಹೊಂದಿರುವ ಅಳತೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Work Function",
+    "kannadaMeaning": "ಕಾರ್ಯ ಕ್ರಿಯೆ (Kārya Kriye)",
+    "explanation": "Minimum energy to remove electron from metal surface.",
+    "kannadaExplanation": "ಲೋಹದಿಂದ ಎಲೆಕ್ಟ್ರಾನ್ ತೆಗೆಯಲು ಬೇಕಾದ ಕನಿಷ್ಠ ಶಕ್ತಿ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Photoelectric Effect",
+    "kannadaMeaning": "ದ್ಯುತಿವಿದ್ಯುತ್ ಪರಿಣಾಮ (Dyutividyut Pariṇāma)",
+    "explanation": "Emission of electrons when light hits a material.",
+    "kannadaExplanation": "ಬೆಳಕು ಬಿದ್ದಾಗ ಎಲೆಕ್ಟ್ರಾನ್ ಬಿಡುಗಡೆಯಾಗುವ ಪ್ರಕ್ರಿಯೆ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Algae",
+    "kannadaMeaning": "ಪಾಚಿ (Pāci)",
+    "explanation": "Simple aquatic plants without stems or leaves.",
+    "kannadaExplanation": "ನೀರಿನಲ್ಲಿ ಬೆಳೆಯುವ ಎಲೆಗಳಿಲ್ಲದ ಸಸ್ಯ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Fungi",
+    "kannadaMeaning": "ಶಿಲೀಂಧ್ರ (Śilīndhra)",
+    "explanation": "Organisms that feed on organic matter like mushrooms.",
+    "kannadaExplanation": "ಕೊಳೆಯುವ ವಸ್ತುಗಳ ಮೇಲೆ ಬೆಳೆಯುವ ಜೀವಿಗಳು.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Osmotic Pressure",
+    "kannadaMeaning": "ಅಭಿಸರಣೆ ಒತ್ತಡ (Abisaraṇe Ottaḍa)",
+    "explanation": "Pressure needed to stop osmosis.",
+    "kannadaExplanation": "ಅಭಿಸರಣೆಯನ್ನು ತಡೆಯಲು ಬೇಕಾದ ಒತ್ತಡ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Diffusion Rate",
+    "kannadaMeaning": "ವಿಸರಣೆ ದರ (Visaraṇe Dara)",
+    "explanation": "Speed at which particles spread.",
+    "kannadaExplanation": "ಕಣಗಳು ಹರಡುವ ವೇಗ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Coordinates",
+    "kannadaMeaning": "ನಿರ್ದೇಶಾಂಕಗಳು (Nirdēśāṅkagaḷu)",
+    "explanation": "Set of numbers showing exact position.",
+    "kannadaExplanation": "ಸ್ಥಾನವನ್ನು ನಿಖರವಾಗಿ ತೋರಿಸುವ ಸಂಖ್ಯೆಗಳು.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Matrix",
+    "kannadaMeaning": "ಮಾತೃಕೆ (Mātr̥ke)",
+    "explanation": "Rectangular array of numbers.",
+    "kannadaExplanation": "ಸಂಖ್ಯೆಗಳ ಆಯತಾಕಾರದ ಜೋಡಣೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Interference",
+    "kannadaMeaning": "ವ್ಯತಿಕರಣ (Vyatikaraṇa)",
+    "explanation": "Overlapping of two waves.",
+    "kannadaExplanation": "ಎರಡು ಅಲೆಗಳು ಒಂದರ ಮೇಲೊಂದು ಬೀಳುವುದು.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Diffraction",
+    "kannadaMeaning": "ವಿವರ್ತನೆ (Vivartane)",
+    "explanation": "Bending of waves around obstacles.",
+    "kannadaExplanation": "ಅಲೆಗಳು ಅಡೆತಡೆಗಳ ಸುತ್ತ ಬಾಗುವುದು.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Anatomy",
+    "kannadaMeaning": "ಶರೀರ ರಚನಾಶಾಸ್ತ್ರ (Śarīra Racanāśāstra)",
+    "explanation": "Structure of living things.",
+    "kannadaExplanation": "ಜೀವಿಗಳ ದೇಹ ರಚನೆಯ ಅಧ್ಯಯನ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Physiology",
+    "kannadaMeaning": "ಶರೀರ ಕ್ರಿಯಾಶಾಸ್ತ್ರ (Śarīra Kriyāśāstra)",
+    "explanation": "Functioning of living organisms.",
+    "kannadaExplanation": "ಜೀವಿಗಳ ದೇಹದ ಕೆಲಸಗಳ ಅಧ್ಯಯನ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Polyatomic Ion",
+    "kannadaMeaning": "ಬಹುಪರಮಾಣು ಅಯಾನು (Bahuparamāṇu Ayānu)",
+    "explanation": "Ion consisting of multiple atoms.",
+    "kannadaExplanation": "ಹಲವು ಪರಮಾಣುಗಳಿರುವ ಅಯಾನು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Valence Electron",
+    "kannadaMeaning": "ವೇಲೆನ್ಸ್ ಎಲೆಕ್ಟ್ರಾನ್ (Vēlens Elekṭrān)",
+    "explanation": "Electron in the outermost shell.",
+    "kannadaExplanation": "ಪರಮಾಣುವಿನ ಹೊರಕವಚದಲ್ಲಿರುವ ಎಲೆಕ್ಟ್ರಾನ್.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Quadratic",
+    "kannadaMeaning": "ವರ್ಗೀಕೃತ (Vargīkr̥ta)",
+    "explanation": "Equation involving the square of a variable.",
+    "kannadaExplanation": "ವರ್ಗವನ್ನು ಹೊಂದಿರುವ ಸಮೀಕರಣ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Parabola",
+    "kannadaMeaning": "ಪ್ಯಾರಾಬೋಲಾ (Pyārābōlā)",
+    "explanation": "U-shaped curve on a graph.",
+    "kannadaExplanation": "ಆಲೇಖದಲ್ಲಿರುವ 'U' ಆಕಾರದ ವಕ್ರರೇಖೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Conductivity",
+    "kannadaMeaning": "ವಾಹಕತೆ (Vāhakate)",
+    "explanation": "Ability to conduct heat or electricity.",
+    "kannadaExplanation": "ವಿದ್ಯುತ್ ಅಥವಾ ಉಷ್ಣವನ್ನು ಹರಿಸುವ ಸಾಮರ್ಥ್ಯ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Insulator",
+    "kannadaMeaning": "ಅವಾಹಕ (Avāhaka)",
+    "explanation": "Material that does not conduct heat or electricity.",
+    "kannadaExplanation": "ವಿದ್ಯುತ್ ಅಥವಾ ಉಷ್ಣವನ್ನು ಹರಿಸದ ವಸ್ತು.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Embryo",
+    "kannadaMeaning": "ಭ್ರೂಣ (Bhrūṇa)",
+    "explanation": "Early stage of development of an organism.",
+    "kannadaExplanation": "ಜೀವಿಯ ಬೆಳವಣಿಗೆಯ ಆರಂಭಿಕ ಹಂತ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Niche",
+    "kannadaMeaning": "ಪರಿಸರ ಸ್ಥಾನ (Parisara Sthāna)",
+    "explanation": "Specific role an organism plays.",
+    "kannadaExplanation": "ಪರಿಸರದಲ್ಲಿ ಜೀವಿಯ ಪಾತ್ರ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Isotope",
+    "kannadaMeaning": "ಐಸೋಟೋಪ್ (Aisōṭōp)",
+    "explanation": "Atoms with same atomic number but different mass.",
+    "kannadaExplanation": "ಒಂದೇ ಪರಮಾಣು ಸಂಖ್ಯೆ ಮತ್ತು ಬೇರೆ ಬೇರೆ ರಾಶಿ ಹೊಂದಿರುವ ಪರಮಾಣುಗಳು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Aromatic",
+    "kannadaMeaning": "ಸುಗಂಧಿತ (Sugandhita)",
+    "explanation": "Organic compounds with a ring structure and special stability.",
+    "kannadaExplanation": "ಉಂಗುರ ರಚನೆ ಹೊಂದಿರುವ ವಿಶೇಷ ಕಾರ್ಬನ್ ಸಂಯುಕ್ತಗಳು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Sphere",
+    "kannadaMeaning": "ಗೋಳ (Gōḷa)",
+    "explanation": "Round 3D shape like a ball.",
+    "kannadaExplanation": "ಚೆಂಡಿನಂತಹ ದುಂಡಗಿನ ಆಕೃತಿ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Cone",
+    "kannadaMeaning": "ಶಂಕು (Śaṅku)",
+    "explanation": "Shape with a circular base and a pointed top.",
+    "kannadaExplanation": "ವೃತ್ತಾಕಾರದ ಅಡಿಪಾಯ ಮತ್ತು ಚೂಪಾದ ತುದಿ ಹೊಂದಿರುವ ಆಕೃತಿ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Luminescence",
+    "kannadaMeaning": "ದಿಪ್ತಿ (Dipti)",
+    "explanation": "Emission of light not caused by heat.",
+    "kannadaExplanation": "ಶಾಖವಿಲ್ಲದೆ ಬೆಳಕು ಹೊರಸೂಸುವಿಕೆ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Fluorescence",
+    "kannadaMeaning": "ಪ್ರತಿದೀಪ್ತಿ (Pratidīpti)",
+    "explanation": "Emission of light during absorption of radiation.",
+    "kannadaExplanation": "ವಿಕಿರಣಗಳನ್ನು ಹೀರಿಕೊಂಡಾಗ ಬೆಳಕು ಬಿಡುಗಡೆಯಾಗುವುದು.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Taxonomy",
+    "kannadaMeaning": "ವರ್ಗೀಕರಣ ಶಾಸ್ತ್ರ (Vargīkaraṇa Śāstra)",
+    "explanation": "Classification of organisms.",
+    "kannadaExplanation": "ಜೀವಿಗಳನ್ನು ಗುಂಪುಗಳಾಗಿ ವಿಂಗಡಿಸುವ ವಿಜ್ಞಾನ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Flora",
+    "kannadaMeaning": "ಸಸ್ಯಸಂಕುಲ (Sasyasaṅkula)",
+    "explanation": "Plants of a particular region.",
+    "kannadaExplanation": "ನಿರ್ದಿಷ್ಟ ಪ್ರದೇಶದ ಸಸ್ಯವರ್ಗ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Fauna",
+    "kannadaMeaning": "ಪ್ರಾಣಿಸಂಕುಲ (Prāṇisaṅkula)",
+    "explanation": "Animals of a particular region.",
+    "kannadaExplanation": "ನಿರ್ದಿಷ್ಟ ಪ್ರದೇಶದ ಪ್ರಾಣಿವರ್ಗ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Exosphere",
+    "kannadaMeaning": "ಬಾಹ್ಯಮಂಡಲ (Bāhyamaṇḍala)",
+    "explanation": "Outermost layer of atmosphere.",
+    "kannadaExplanation": "ವಾತಾವರಣದ ಅತ್ಯಂತ ಹೊರಪದರ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Troposphere",
+    "kannadaMeaning": "ಪರಿವರ್ತನಾ ಮಂಡಲ (Parivartanā Maṇḍala)",
+    "explanation": "Lowest layer of atmosphere where weather occurs.",
+    "kannadaExplanation": "ವಾತಾವರಣದ ಅತ್ಯಂತ ಕೆಳಗಿನ ಪದರ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Equilibrium",
+    "kannadaMeaning": "ಸಮತೋಲನ (Samatōlana)",
+    "explanation": "State where opposing forces are balanced.",
+    "kannadaExplanation": "ವಿರೋಧಿ ಬಲಗಳು ಸಮನಾಗಿರುವ ಸ್ಥಿತಿ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Reversible Reaction",
+    "kannadaMeaning": "ಪ್ರತಿಕ್ರಮಣೀಯ ಕ್ರಿಯೆ (Pratikramaṇīya Kriye)",
+    "explanation": "Reaction that can go in both directions.",
+    "kannadaExplanation": "ಎರಡೂ ಕಡೆ ನಡೆಯಬಲ್ಲ ರಾಸಾಯನಿಕ ಕ್ರಿಯೆ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Integral",
+    "kannadaMeaning": "ಇಂಟೆಗ್ರಲ್ (Inṭegral)",
+    "explanation": "Sum of infinitesimal parts.",
+    "kannadaExplanation": "ಸಣ್ಣ ಭಾಗಗಳ ಒಟ್ಟು ಮೊತ್ತ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Derivative",
+    "kannadaMeaning": "ಡೆರಿವೇಟಿವ್ (Derivēṭiv)",
+    "explanation": "Rate of change of a function.",
+    "kannadaExplanation": "ಬದಲಾವಣೆಯ ದರವನ್ನು ಸೂಚಿಸುವ ಬೆಲೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Induction",
+    "kannadaMeaning": "ಪ್ರೇರಣೆ (Prēraṇe)",
+    "explanation": "Production of electricity or magnetism by nearby object.",
+    "kannadaExplanation": "ಸಮೀಪದ ವಸ್ತುವಿನಿಂದ ವಿದ್ಯುತ್ ಅಥವಾ ಕಾಂತೀಯತೆ ಉತ್ಪಾದನೆ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Generator",
+    "kannadaMeaning": "ವಿದ್ಯುತ್ ಜನಕ (Vidyut Janaka)",
+    "explanation": "Machine that converts mechanical energy to electricity.",
+    "kannadaExplanation": "ಯಾಂತ್ರಿಕ ಶಕ್ತಿಯನ್ನು ವಿದ್ಯುತ್ ಶಕ್ತಿಯಾಗಿ ಬದಲಿಸುವ ಯಂತ್ರ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Anatomy",
+    "kannadaMeaning": "ಅಂಗರಚನಾಶಾಸ್ತ್ರ (Aṅgaracanāśāstra)",
+    "explanation": "Study of bodily structure.",
+    "kannadaExplanation": "ದೇಹದ ಭಾಗಗಳ ರಚನೆಯ ಅಧ್ಯಯನ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Genetics",
+    "kannadaMeaning": "ತಳಿಶಾಸ್ತ್ರ (Taḷiśāstra)",
+    "explanation": "Study of heredity.",
+    "kannadaExplanation": "ಆನುವಂಶಿಕತೆಯ ಅಧ್ಯಯನ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Buffer",
+    "kannadaMeaning": "ಬಫರ್ (Baphar)",
+    "explanation": "Solution that resists changes in pH.",
+    "kannadaExplanation": "pH ಬದಲಾವಣೆಯನ್ನು ತಡೆಯುವ ದ್ರಾವಣ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Mole",
+    "kannadaMeaning": "ಮೋಲ್ (Mōl)",
+    "explanation": "Amount of substance containing Avogadro number of particles.",
+    "kannadaExplanation": "ವಸ್ತುವಿನ ಪ್ರಮಾಣದ ಅಳತೆ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Vector",
+    "kannadaMeaning": "ಸದೀಶ (Sadīśa)",
+    "explanation": "Quantity with magnitude and direction.",
+    "kannadaExplanation": "ಗಾತ್ರ ಮತ್ತು ದಿಕ್ಕು ಎರಡನ್ನೂ ಹೊಂದಿರುವ ಅಳತೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Set",
+    "kannadaMeaning": "ಗಣ (Gaṇa)",
+    "explanation": "Collection of distinct objects.",
+    "kannadaExplanation": "ವಸ್ತುಗಳ ಒಂದು ಸಂಗ್ರಹ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Circuit",
+    "kannadaMeaning": "ಪರಿಪಥ (Paripatha)",
+    "explanation": "Path for electric current.",
+    "kannadaExplanation": "ವಿದ್ಯುತ್ ಹರಿಯುವ ಹಾದಿ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Switch",
+    "kannadaMeaning": "ಸ್ವಿಚ್ (Svic)",
+    "explanation": "Device to open or close a circuit.",
+    "kannadaExplanation": "ವಿದ್ಯುತ್ ಹರಿವನ್ನು ನಿಯಂತ್ರಿಸುವ ಸಾಧನ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Microbe",
+    "kannadaMeaning": "ಸೂಕ್ಷ್ಮಜೀವಿ (Sūkṣmajīvi)",
+    "explanation": "Tiny organism visible only under microscope.",
+    "kannadaExplanation": "ಕಣ್ಣಿಗೆ ಕಾಣಿಸದ ಅತಿ ಸಣ್ಣ ಜೀವಿ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Parasite",
+    "kannadaMeaning": "ಪರಾವಲಂಬಿ (Parāvalambi)",
+    "explanation": "Organism that lives on or in a host.",
+    "kannadaExplanation": "ಬೇರೆ ಜೀವಿಯನ್ನು ಅವಲಂಬಿಸಿ ಬದುಕುವ ಜೀವಿ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Hydrolysis",
+    "kannadaMeaning": "ಜಲವಿಚ್ಛೇದನ (Jalavicchedana)",
+    "explanation": "Chemical breakdown due to reaction with water.",
+    "kannadaExplanation": "ನೀರಿನೊಂದಿಗೆ ಕ್ರಿಯೆ ನಡೆಸಿ ವಿಭಜನೆಯಾಗುವುದು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Adsorption",
+    "kannadaMeaning": "ಅದಿಶೋಷಣೆ (Adishōṣaṇe)",
+    "explanation": "Accumulation of molecules on a surface.",
+    "kannadaExplanation": "ಮೇಲ್ಮೈ ಮೇಲೆ ಅಣುಗಳು ಅಂಟಿಕೊಳ್ಳುವುದು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Ellipse",
+    "kannadaMeaning": "ದೀರ್ಘವೃತ್ತ (Dīrghavr̥tta)",
+    "explanation": "Oval shape.",
+    "kannadaExplanation": "ಮೊಟ್ಟೆಯಂತಹ ಆಕಾರ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Tangent",
+    "kannadaMeaning": "ಸ್ಪರ್ಶಕ (Sparśaka)",
+    "explanation": "A line that touches a circle.",
+    "kannadaExplanation": "ವೃತ್ತವನ್ನು ಸ್ಪರ್ಶಿಸುವ ರೇಖೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Light",
+    "kannadaMeaning": "ಬೆಳಕು (Beḷaku)",
+    "explanation": "Electromagnetic radiation visible to eyes.",
+    "kannadaExplanation": "ಕಣ್ಣಿಗೆ ಕಾಣಿಸುವ ವಿದ್ಯುತ್ಕಾಂತೀಯ ವಿಕಿರಣ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Prism",
+    "kannadaMeaning": "ಪ್ರಿಸ್ಮ್ (Prism)",
+    "explanation": "Glass object that separates light into colors.",
+    "kannadaExplanation": "ಬೆಳಕನ್ನು ಬಣ್ಣಗಳಾಗಿ ವಿಂಗಡಿಸುವ ಗಾಜಿನ ತುಂಡು.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Ecology",
+    "kannadaMeaning": "ಪರಿಸರ ವಿಜ್ಞಾನ (Parisara Vijñāna)",
+    "explanation": "Study of organisms and their environment.",
+    "kannadaExplanation": "ಜೀವಿಗಳು ಮತ್ತು ಪರಿಸರದ ನಡುವಿನ ಸಂಬಂಧದ ಅಧ್ಯಯನ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Habitat",
+    "kannadaMeaning": "ವಾಸಸ್ಥಳ (Vāsasthaḷa)",
+    "explanation": "Place where an organism lives.",
+    "kannadaExplanation": "ಜೀವಿಯ ವಾಸದ ಜಾಗ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Combustion",
+    "kannadaMeaning": "ದಹನ (Dahana)",
+    "explanation": "Chemical reaction with oxygen producing heat and light.",
+    "kannadaExplanation": "ಆಮ್ಲಜನಕದೊಂದಿಗೆ ಉರಿದು ಬೆಳಕು ಮತ್ತು ಶಾಖ ನೀಡುವುದು.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Alloy",
+    "kannadaMeaning": "ಮಿಶ್ರಲೋಹ (Miśralōha)",
+    "explanation": "Mixture of two or more metals.",
+    "kannadaExplanation": "ಎರಡು ಅಥವಾ ಹೆಚ್ಚಿನ ಲೋಹಗಳ ಮಿಶ್ರಣ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Prime",
+    "kannadaMeaning": "ಅವಿಭಾಜ್ಯ (Avibhājya)",
+    "explanation": "Number having no divisors other than 1 and itself.",
+    "kannadaExplanation": "ಬೇರೆ ಸಂಖ್ಯೆಗಳಿಂದ ಭಾಗವಾಗದ ಸಂಖ್ಯೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "LCM",
+    "kannadaMeaning": "ಲ.ಸಾ.ಅ (L.S.A)",
+    "explanation": "Least Common Multiple.",
+    "kannadaExplanation": "ಲಘುತಮ ಸಾಮಾನ್ಯ ಅಪವರ್ತ್ಯ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Kinetic Energy",
+    "kannadaMeaning": "ಚಲನಶಕ್ತಿ (Calanaśakti)",
+    "explanation": "Energy of an object in motion.",
+    "kannadaExplanation": "ಚಲಿಸುತ್ತಿರುವ ವಸ್ತು ಹೊಂದಿರುವ ಶಕ್ತಿ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Potential Energy",
+    "kannadaMeaning": "ಸ್ಥಿತಿಶಕ್ತಿ (Sthitiśakti)",
+    "explanation": "Stored energy due to position.",
+    "kannadaExplanation": "ವಸ್ತುವಿನ ಸ್ಥಾನದಿಂದ ಉಂಟಾಗುವ ಶಕ್ತಿ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Enzyme",
+    "kannadaMeaning": "ಕಿಣ್ವ (Kiṇva)",
+    "explanation": "Protein that speeds up reactions.",
+    "kannadaExplanation": "ಜೈವಿಕ ಕ್ರಿಯೆ ವೇಗಗೊಳಿಸುವ ಪ್ರೋಟೀನ್.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Hormone",
+    "kannadaMeaning": "ಹಾರ್ಮೋನ್ (Hārmōn)",
+    "explanation": "Body's chemical messenger.",
+    "kannadaExplanation": "ದೇಹದ ರಾಸಾಯನಿಕ ಸಂದೇಶಕಾರ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Neutral",
+    "kannadaMeaning": "ತಟಸ್ಥ (Taṭastha)",
+    "explanation": "Neither acidic nor basic.",
+    "kannadaExplanation": "ಆಮ್ಲವೂ ಅಲ್ಲದ, ಪ್ರತ್ಯಾಮ್ಲವೂ ಅಲ್ಲದ ಸ್ಥಿತಿ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Solubility",
+    "kannadaMeaning": "ದ್ರಾವಣಶೀಲತೆ (Drāvaṇaśīlate)",
+    "explanation": "How much can dissolve.",
+    "kannadaExplanation": "ವಸ್ತು ಕರಗುವ ಪ್ರಮಾಣ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Square Root",
+    "kannadaMeaning": "ವರ್ಗಮೂಲ (Vargamūla)",
+    "explanation": "Number that produces a given value when multiplied by itself.",
+    "kannadaExplanation": "ತನ್ನಿಂದಲೇ ಗುಣಿಸಿದಾಗ ಮೂಲ ಸಂಖ್ಯೆ ನೀಡುವ ಬೆಲೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Cube Root",
+    "kannadaMeaning": "ಘನಮೂಲ (Ghanamūla)",
+    "explanation": "Number that produces a given value when multiplied by itself thrice.",
+    "kannadaExplanation": "ಮೂರು ಬಾರಿ ಗುಣಿಸಿದಾಗ ಮೂಲ ಸಂಖ್ಯೆ ನೀಡುವ ಬೆಲೆ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Radiation",
+    "kannadaMeaning": "ವಿಕಿರಣ (Vikiraṇa)",
+    "explanation": "Energy traveling as waves or particles.",
+    "kannadaExplanation": "ಅಲೆಗಳ ರೂಪದಲ್ಲಿ ಸಾಗುವ ಶಕ್ತಿ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Laser",
+    "kannadaMeaning": "ಲೇಸರ್ (Lēsar)",
+    "explanation": "Intense beam of light of single color.",
+    "kannadaExplanation": "ಒಂದೇ ಬಣ್ಣದ ತೀವ್ರ ಬೆಳಕಿನ ಕಿರಣ.",
+    "subject": "Physics"
+  },
+  {
+    "englishWord": "Germ",
+    "kannadaMeaning": "ರೋಗಾಣು (Rōgāṇu)",
+    "explanation": "Microorganism that causes disease.",
+    "kannadaExplanation": "ಕಾಯಿಲೆ ತರುವ ಸಣ್ಣ ಜೀವಿ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Organelle",
+    "kannadaMeaning": "ಅಂಗಾಂಗ (Aṅgāṅga)",
+    "explanation": "Part of a cell with specific job.",
+    "kannadaExplanation": "ಜೀವಕೋಶದೊಳಗಿನ ಸಣ್ಣ ಭಾಗ.",
+    "subject": "Biology"
+  },
+  {
+    "englishWord": "Molecule",
+    "kannadaMeaning": "ಅಣು (Aṇu)",
+    "explanation": "Smallest part of a compound.",
+    "kannadaExplanation": "ಸಂಯುಕ್ತದ ಅತ್ಯಂತ ಚಿಕ್ಕ ಭಾಗ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Periodic Table",
+    "kannadaMeaning": "ಆವರ್ತಕ ಕೋಷ್ಟಕ (Āvartaka Kōṣṭaka)",
+    "explanation": "Table of chemical elements.",
+    "kannadaExplanation": "ಮೂಲಧಾತುಗಳ ಜೋಡಣೆಯ ಪಟ್ಟಿ.",
+    "subject": "Chemistry"
+  },
+  {
+    "englishWord": "Graph",
+    "kannadaMeaning": "ಆಲೇಖ (Ālēkha)",
+    "explanation": "Diagram showing relation between variables.",
+    "kannadaExplanation": "ಮಾಹಿತಿಯನ್ನು ತೋರಿಸುವ ಚಿತ್ರ.",
+    "subject": "Maths"
+  },
+  {
+    "englishWord": "Compass",
+    "kannadaMeaning": "ದಿಕ್ಸೂಚಿ (Diksūci)",
+    "explanation": "Tool showing direction.",
+    "kannadaExplanation": "ದಿಕ್ಕನ್ನು ತೋರಿಸುವ ಸಾಧನ.",
+    "subject": "Physics"
+  }
+]
